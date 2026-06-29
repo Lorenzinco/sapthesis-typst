@@ -1,0 +1,10 @@
+[package]
+name = "sapthesis"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["Typst port by project contributors", "Inspired by Francesco Biccari's LaTeX sapthesis class"]
+license = "LPPL-1.3c"
+description = "A Typst thesis template inspired by the Sapienza University of Rome LaTeX sapthesis class."
+keywords = ["typst", "thesis", "sapienza", "sapthesis"]
+categories = ["thesis"]
+exclude = ["upstream"]
